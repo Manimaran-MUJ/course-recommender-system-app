@@ -1,0 +1,6 @@
+streamlit
+streamlit-aggrid
+pandas
+numpy
+scikit-learn
+scipy
